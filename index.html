@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Requinte Padaria e Confeitaria | Cachoeiro de Itapemirim</title>
+<meta name="description" content="Pães, salgados, bolos e doces. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--verde:#1d3524;--verde2:#2a4a33;--ouro:#b98a3e;--ourol:#e3bd72;--cacau:#2b1a12;--creme:#f7efe0;--fruta:#c0392f}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;color:var(--cacau);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Young Serif",serif;font-weight:400;line-height:1.08}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.rot{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#7d5818;margin-bottom:14px}
+.esc .rot{color:var(--ourol)}.esc{background:var(--verde);color:var(--creme)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:4px;background:var(--fruta);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px}
+.btn.o{background:transparent;border:1.5px solid var(--ourol);color:var(--creme)}
+/* topo */
+.topo{padding:0;background:var(--verde);color:var(--creme)}
+.topo .foto{aspect-ratio:4/3.1;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px 20px 56px}
+.topo h1{font-size:clamp(40px,11vw,92px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--ourol)}
+.topo p{max-width:520px;margin-bottom:26px;color:#e9dfc8}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.sel{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ourol);margin-bottom:18px;font-weight:700}
+.sel:before{content:"";width:34px;height:1.5px;background:var(--ourol)}
+@media(min-width:900px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,820px)}.topo .foto{aspect-ratio:auto;order:2}.topo .tx{order:1;display:flex;flex-direction:column;justify-content:center;padding:60px 56px 60px max(20px,calc((100vw - 1120px)/2))}}
+.faixa{background:var(--ouro);color:var(--cacau);padding:18px 0;font-weight:700;text-align:center;font-size:15px}
+.faixa b{font-family:"Young Serif";font-size:22px;font-weight:400;margin-right:8px}
+/* vitrine */
+.vit h2{font-size:clamp(32px,7vw,56px);margin-bottom:12px;max-width:14em}
+.vit .intro{max-width:520px;margin-bottom:40px;color:#5b4637}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card .pic{aspect-ratio:4/3.4;overflow:hidden;background:#d9cbb0;border-radius:4px}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:27px;margin:16px 0 6px}.card p{color:#5b4637;margin-bottom:14px;min-width:0}
+.card a{color:var(--fruta);font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+@media(min-width:800px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(1),.card:nth-child(2){grid-column:span 3}}
+/* frase */
+.frase{text-align:center;padding:96px 0}.frase p{font-family:"Young Serif";font-size:clamp(28px,6.4vw,54px);line-height:1.2;max-width:17em;margin:auto}
+/* casa */
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .pic{overflow:hidden;border-radius:4px}.casa .pic img{width:100%}
+.casa h2{font-size:clamp(30px,6vw,48px);margin-bottom:16px}.casa p+p{margin-top:12px}
+@media(min-width:800px){.casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:30px}.esc .gal{max-width:760px}
+.gal img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:4px}
+.gal .alta img{aspect-ratio:3/4}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+h2.t{font-size:clamp(30px,6vw,48px)}
+/* depoimentos */
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}
+.dep blockquote{background:var(--verde2);padding:26px;border-radius:4px;border-top:3px solid var(--ourol)}
+.dep .e{color:var(--ourol);letter-spacing:.2em;font-size:15px;margin-bottom:10px}
+.dep p{font-size:18px;margin-bottom:14px}.dep cite{font-style:normal;font-size:14px;color:#cfc3a8;font-weight:700}
+@media(min-width:800px){.dep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:#efe3cb}
+form[data-pedido]{background:var(--creme);padding:26px;border-radius:6px;margin-top:26px;border:1px solid #dccfb3;max-width:720px}
+fieldset{border:0;padding:0;margin-bottom:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+legend{font-family:"Young Serif";font-size:22px;margin-bottom:12px}
+fieldset label{display:flex;align-items:center;padding:10px 14px;border:1.5px solid #cdbd9c;border-radius:4px;font-weight:500;min-width:0}
+fieldset label:has(input[type=checkbox]:checked){background:var(--verde);border-color:var(--verde);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+form>label{display:block;font-weight:700;margin-bottom:6px}
+form input[type=text]{border:1.5px solid #cdbd9c;border-radius:4px;padding:0 14px;font:inherit;background:#fff;margin-bottom:16px}
+[data-msg]{background:#fff;border-left:4px solid var(--ouro);padding:14px 16px;margin-bottom:18px;font-size:16px}
+/* duvidas */
+details{border-bottom:1px solid #cdbd9c}summary{font-weight:700;padding:10px 0}details p{padding:0 0 18px;max-width:640px;color:#5b4637}
+.duv{max-width:760px}
+/* horario */
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.hor table{width:100%;border-collapse:collapse;margin-top:18px}.hor td{padding:11px 0;border-bottom:1px solid #4b6a54}.hor td:last-child{text-align:right;color:var(--ourol);font-weight:700}
+.hor address{font-style:normal;font-size:19px;margin:18px 0 22px}
+@media(min-width:800px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer{background:#14261a;color:#b9ae94;padding:28px 0 100px;font-size:14px;text-align:center}
+.fix{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}.fix .btn{width:100%;box-shadow:0 8px 24px #0006}
+@media(min-width:900px){.fix{left:auto;width:260px}}
+</style></head><body>
+
+<header class="topo">
+ <div class="foto"><img src="img/bolo.jpg" alt="Bolo de frutas com kiwi, uva, manga e morango" width="1200" height="895" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="sel" data-abre="0">Padaria e Confeitaria · Cachoeiro de Itapemirim</p>
+  <h1 data-abre="1">Do pão da manhã ao <em>bolo da festa.</em></h1>
+  <p data-abre="2">Pães, salgados, roscas, bolos e doces feitos pela Requinte. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+   <a class="btn o" data-btn href="#vitrine">Ver a vitrine</a>
+  </div>
+ </div>
+</header>
+<div class="faixa"><b>4,5</b> nota no Google · 194 avaliações</div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot">A vitrine</p>
+ <h2>O que sai do forno e da confeitaria</h2>
+ <p class="intro">Toque em pedir e a conversa já abre no WhatsApp com o item escolhido.</p>
+ <div class="cards">
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/bolo2.jpg" alt="Bolo de frutas" loading="lazy" width="800" height="528"></div><h3>Bolo de frutas</h3><p>Massa fofinha, creme e cobertura de kiwi, uva, manga e morango. Para a mesa de aniversário e para o domingo.</p><a data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Quero%20saber%20do%20bolo%20de%20frutas." target="_blank" rel="noopener">Pedir o bolo</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces e bolos" loading="lazy" width="1150" height="540"></div><h3>Doces e bolos da vitrine</h3><p>Bolo confeitado, doces e tortas para quem quer levar algo bonito para a mesa.</p><a data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Quero%20saber%20dos%20doces%20e%20bolos." target="_blank" rel="noopener">Pedir doces</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/salgados.jpg" alt="Salgados" loading="lazy" width="640" height="360"></div><h3>Salgados</h3><p>Para o lanche da tarde, a reunião ou a festa em casa.</p><a data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Quero%20saber%20dos%20salgados." target="_blank" rel="noopener">Pedir salgados</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/assados.jpg" alt="Bandeja de assados" loading="lazy" width="940" height="470"></div><h3>Bandeja de assados</h3><p>Assados fatiados na bandeja, bons para dividir na mesa.</p><a data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Quero%20saber%20dos%20assados." target="_blank" rel="noopener">Pedir assados</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/roscas.jpg" alt="Roscas e pães na vitrine" loading="lazy" width="1200" height="754"></div><h3>Pães e roscas</h3><p>Todo dia na vitrine, para o café da manhã e o café da tarde.</p><a data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Quero%20saber%20dos%20p%C3%A3es%20e%20roscas." target="_blank" rel="noopener">Pedir pães</a></article>
+ </div>
+</div></section>
+
+<section class="esc frase"><div class="w"><p data-palavras>Padaria de bairro com capricho de confeitaria: tem pão quente de manhã e bolo bonito para o parabéns.</p></div></section>
+
+<section class="casa"><div class="w g">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Requinte Padaria e Confeitaria" loading="lazy" width="1200" height="1210"></div></div>
+ <div data-entra="sobe"><p class="rot">A casa</p><h2>Passe na Requinte</h2>
+ <p>Fica na Rua Santa Teresinha, 14, no bairro Santa Helena, em Cachoeiro de Itapemirim.</p>
+ <p>Dentro tem a vitrine de pães, roscas e doces e mesas para sentar e tomar o café com calma. Quem já foi fala do atendimento simpático e do ambiente limpo e organizado.</p>
+ <p style="margin-top:22px"><a class="btn" data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+</div></section>
+
+<section class="esc"><div class="w">
+ <p class="rot">Para sentar</p><h2 class="t">Mesas para o café sem pressa</h2>
+ <div class="gal">
+  <div data-entra="foto"><div class="pic"><img src="img/mesas.jpg" alt="Mesas de madeira da Requinte" loading="lazy" width="1200" height="1410" style="aspect-ratio:4/3.6;object-fit:cover;width:100%"></div></div>
+   </div>
+</div></section>
+
+<section><div class="w">
+ <p class="rot">Galeria</p><h2 class="t">Um pouco da Requinte</h2>
+ <div class="gal">
+  <img src="img/salgados.jpg" alt="Salgados" loading="lazy" width="640" height="360">
+  <img src="img/vitrine.jpg" alt="Vitrine de doces" loading="lazy" width="1150" height="540">
+  <img src="img/assados.jpg" alt="Assados" loading="lazy" width="940" height="470">
+ </div>
+</div></section>
+
+<section class="esc"><div class="w">
+ <p class="rot">Quem já passou por aqui</p><h2 class="t">Quem deu 5 estrelas</h2>
+ <div class="dep">
+  <blockquote><div class="e">★★★★★</div><p>O bolo confeitado da Requinte é maravilhoso. Além de lindos, o sabor é indiscutível.</p><cite>Flávia B. · no Google</cite></blockquote>
+  <blockquote><div class="e">★★★★★</div><p>Melhor atendimento que nossa cidade tem. Produtos sempre deliciosos, receitas diversificadas e deliciosas. Ambiente sempre limpo e organizado. Ótimo lugar!</p><cite>Dani · no Google</cite></blockquote>
+  <blockquote><div class="e">★★★★★</div><p>O lugar é exelente, tem várias variedas de doces, de exelente qualidade, lugar tranquilo, silencioso, os funcionários são super simpáticos, voltarei sempre que puder</p><cite>Fernanda · no Google</cite></blockquote>
+  <blockquote><div class="e">★★★★★</div><p>Super indico. Excelente atendimento e produtos de alta qualidade.</p><cite>Wanderley V. · no Google</cite></blockquote>
+  <blockquote><div class="e">★★★★★</div><p>Compro pães todos dias muito boa padaria</p><cite>Ligia S. · no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <p class="rot">Monte o pedido</p><h2 class="t">O que vai hoje?</h2>
+ <form data-pedido="5528999550905" data-oi="Oi, Requinte! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha o que quer</legend>
+   <label><input type="checkbox" value="bolo de frutas">Bolo de frutas</label>
+   <label><input type="checkbox" value="bolo confeitado">Bolo confeitado</label>
+   <label><input type="checkbox" value="doces">Doces</label>
+   <label><input type="checkbox" value="salgados" checked>Salgados</label>
+   <label><input type="checkbox" value="pães">Pães</label>
+   <label><input type="checkbox" value="roscas">Roscas</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Requinte! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5528999550905" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section><div class="w duv">
+ <p class="rot">Dúvidas</p><h2 class="t" style="margin-bottom:22px">Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer em "Monte o pedido" e toque em enviar: a conversa abre no WhatsApp da Requinte com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a Requinte passa na conversa, de acordo com o que você escolher.</p></details>
+ <details><summary>Fazem bolo para festa?</summary><p>Quem já provou elogia o bolo confeitado. Conte no WhatsApp a data e o tamanho da festa.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Que horas abre?</summary><p>De segunda a sexta, das 5h30 às 19h. Sábado, das 5h45 às 19h. Domingo, das 6h ao meio-dia.</p></details>
+ <details><summary>Posso ir até aí?</summary><p>Pode. A Requinte fica na Rua Santa Teresinha, 14, bairro Santa Helena, em Cachoeiro de Itapemirim.</p></details>
+</div></section>
+
+<section class="esc hor"><div class="w g">
+ <div><p class="rot">Horário</p><h2 class="t">Abre cedo, fecha à tarde</h2>
+ <table><tr><td>Segunda a sexta</td><td>5h30 às 19h</td></tr><tr><td>Sábado</td><td>5h45 às 19h</td></tr><tr><td>Domingo</td><td>6h às 12h</td></tr></table></div>
+ <div><p class="rot">Endereço</p><address>Rua Santa Teresinha, 14<br>Santa Helena, Cachoeiro de Itapemirim - ES<br>CEP 29307-090</address>
+ <a class="btn o" data-btn href="https://maps.google.com/?cid=14865136598782268279" target="_blank" rel="noopener">Abrir no Google Maps</a>
+ <p style="margin-top:14px"><a class="btn" data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+</div></section>
+<footer>Requinte Padaria e Confeitaria · Cachoeiro de Itapemirim - ES</footer>
+<div class="fix" id="fix"><a class="btn" data-btn href="https://wa.me/5528999550905?text=Oi%2C%20Requinte!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
